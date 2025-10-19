@@ -1,0 +1,14 @@
+# Core
+pandas>=2.0,<3
+scikit-learn>=1.4,<1.6
+scipy>=1.11,<1.14
+joblib>=1.3,<2
+matplotlib>=3.8,<3.9
+Pillow==9.5.0
+
+# GUI
+kivy==2.3.0
+kivymd==1.2.0
+kivy_deps.sdl2==0.7.0; platform_system == "Windows"
+kivy_deps.glew==0.3.1; platform_system == "Windows"
+

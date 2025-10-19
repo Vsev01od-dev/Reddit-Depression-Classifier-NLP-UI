@@ -1,0 +1,42 @@
+{
+  "best_model": "tfidf+ComplementNB(alpha=0.1)",
+  "chosen_threshold": 0.6049356844848987,
+  "target_precision": 0.9,
+  "classification_report": {
+    "0": {
+      "precision": 0.9449035812672176,
+      "recall": 0.8794871794871795,
+      "f1-score": 0.9110225763612217,
+      "support": 780.0
+    },
+    "1": {
+      "precision": 0.8855054811205847,
+      "recall": 0.9478487614080835,
+      "f1-score": 0.9156171284634761,
+      "support": 767.0
+    },
+    "accuracy": 0.9133807369101486,
+    "macro avg": {
+      "precision": 0.9152045311939012,
+      "recall": 0.9136679704476315,
+      "f1-score": 0.9133198524123489,
+      "support": 1547.0
+    },
+    "weighted avg": {
+      "precision": 0.9154541030432568,
+      "recall": 0.9133807369101486,
+      "f1-score": 0.9133005475715832,
+      "support": 1547.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      686,
+      94
+    ],
+    [
+      40,
+      727
+    ]
+  ]
+}
